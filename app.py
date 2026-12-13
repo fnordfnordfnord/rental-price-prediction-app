@@ -12,7 +12,7 @@ def load_model():
 model = load_model()
 
 # Streamlit UI for Price Prediction
-st.title("Airbnb Rental Price Prediction App")
+st.title("Fnord's Airbnb Rental Price Prediction App")
 st.write("This tool predicts the price of an Airbnb listing based on the property details.")
 
 st.subheader("Enter the listing details:")
